@@ -1,1 +1,1 @@
-google.com, {{ADMOB_PUBLISHER_ID}}, DIRECT, f08c47fec0942fa0
+google.com, pub-7192982720144723, DIRECT, f08c47fec0942fa0
